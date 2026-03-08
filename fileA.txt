@@ -1,2 +1,3 @@
 Commit 1 featureA
 Commit 2 featureA
+Commit 3 featureA
